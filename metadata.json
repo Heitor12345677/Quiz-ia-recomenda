@@ -1,0 +1,5 @@
+{
+  "name": "AI Tool Recommender",
+  "description": "A personalized quiz to find the best AI tools for your needs, powered by Gemini.",
+  "requestFramePermissions": []
+}
